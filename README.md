@@ -1,3 +1,3 @@
-# Against-All-Odds-Releases
+# Kontrol-Releases
 
 hi salsalin mo 'ko now na please kahit ngayong gabi lang lods tv
