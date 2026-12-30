@@ -7,8 +7,8 @@ A Roblox account manager for Windows.
 
 [**Download the latest release**](https://github.com/xo-k/Kontrol-Releases/releases/latest)
 
-<a href="assets/Kontrol-video.mov">
-  <img src="assets/Kontrol-demo.mov" alt="Kontrol demo" width="320">
+<a href="assets/Kontrol-video.gif">
+  <img src="assets/Kontrol-demo.gif" alt="Kontrol demo" width="320">
 </a>
 
 <sub>Click the preview to open the full video with sound.</sub>
